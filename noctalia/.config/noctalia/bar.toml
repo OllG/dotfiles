@@ -3,11 +3,11 @@ order = ["main"]
 
 [bar.default]
 position = "top"
-thickness = 40
+thickness = 36
 background_opacity = 0.8
-margin_ends        = 70
+margin_ends        = 5
 widget_spacing     = 20
-scale              = 1.4
+scale              = 1.2
 #font_scale         = 1.2
 padding = 20
 
@@ -20,9 +20,9 @@ reserve_space      = true
 auto_hide_reserve_space = false
 layer              = "top"
 
-start  = ["control-center", "launcher",  "workspaces"]
+start  = ["control-center", "launcher", "battery", "workspaces"]
 center = ["clock"]
-end    = ["battery", "tray", "notifications", "network", "bluetooth", "brightness", "volume", "session"]
+end    = ["tray", "notifications", "network", "bluetooth", "brightness", "volume", "session"]
 #end    = ["media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session"]
 
 
@@ -39,8 +39,8 @@ show_label = false
 show_label = false
 
 [widget.battery]
-font_scale = 0.9
-#show_label = false
+#font_scale = 0.9
+show_label = false
 
 [widget.workspaces]
 #separator = " "
