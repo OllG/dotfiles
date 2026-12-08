@@ -22,6 +22,9 @@
 //spawn Noctalia shell
 spawn-at-startup "noctalia"
 spawn-at-startup "dbus-update-activation-environment" "--all"
+spawn-at-startup "sh" "-c" "gnome-keyring-daemon --start --components=secrets"
+
+prefer-no-csd
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
@@ -517,7 +520,7 @@ window-rule {
 }
 window-rule {
     match app-id="code"
-    open-fullscreen true
+    open-maximized true
 }
 
 window-rule {
