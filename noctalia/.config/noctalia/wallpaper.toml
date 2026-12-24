@@ -1,6 +1,6 @@
 [wallpaper]
 enabled = true
-directory = "~/Pictures/Wallpapers"
+directory = "~/Pictures/Wallpapers-1080p"
 fill_mode = "crop"
 transition = ["fade"]
 transition_duration = 1000
