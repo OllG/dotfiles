@@ -11,14 +11,6 @@
 // See the binds section below for more spawn examples.
 // This line starts waybar, a commonly used bar for Wayland compositors.
 
-//spawn-at-startup "hyprpaper"
-
-//spawn-sh-at-startup "swaybg -m fill -i ~/Pictures/Wallpapers/default/clay.jpg"
-//spawn-sh-at-startup "~/.config/niri/wp-changer.sh ~/Pictures/Wallpapers 1200s"
-
-//spawn-at-startup "waybar"
-//spawn-sh-at-startup "waybar -c ~/.config/waybar/config_niri.jsonc -s ~/.config/waybar/style_niri.css"
-
 //spawn Noctalia shell
 spawn-at-startup "noctalia"
 spawn-at-startup "dbus-update-activation-environment" "--all"
@@ -330,7 +322,7 @@ layout {
 
     background-color "#2e3440"
     // Set gaps around windows in logical pixels.
-    gaps 6 
+    gaps 8 
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
