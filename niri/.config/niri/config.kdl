@@ -48,7 +48,7 @@ binds {
     //Mod+W hotkey-overlay-title="Open a Browser: Brave Origin" { spawn-sh "brave-origin --ozone-platform=wayland"; }
     Mod+Shift+W hotkey-overlay-title="Open a Browser: Brave Origin" { spawn "brave-origin"; }
     Mod+W hotkey-overlay-title="Open a Browser: Firefox" { spawn "firefox"; }
-    Mod+N hotkey-overlay-title="Open a Thunar" { spawn "thunar"; }
+    Mod+N hotkey-overlay-title="Open a Nemo" { spawn "nemo"; }
 
     Mod+Q repeat=false { close-window; }
 
