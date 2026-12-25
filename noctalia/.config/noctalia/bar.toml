@@ -50,9 +50,9 @@ capsule_opacity    = 0.9
 capsule_border_width = 1.0
 
 
-start  = ["launcher", "battery", "workspaces"]
+start  = ["control-center", "launcher", "battery", "workspaces"]
 center = ["clock"]
-end    = ["tray", "notifications", "network", "bluetooth", "brightness", "volume", "control-center", "session"]
+end    = ["tray", "notifications", "network", "bluetooth", "brightness", "volume", "session"]
 #end    = ["media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session"]
 
 
