@@ -14,7 +14,7 @@
 //spawn Noctalia shell
 spawn-at-startup "noctalia"
 spawn-at-startup "dbus-update-activation-environment" "--all"
-spawn-at-startup "sh" "-c" "gnome-keyring-daemon --start --components=secrets"
+//spawn-at-startup "sh" "-c" "gnome-keyring-daemon --start --components=secrets"
 
 prefer-no-csd
 
@@ -48,7 +48,7 @@ binds {
     //Mod+W hotkey-overlay-title="Open a Browser: Brave Origin" { spawn-sh "brave-origin --ozone-platform=wayland"; }
     Mod+Shift+W hotkey-overlay-title="Open a Browser: Brave Origin" { spawn "brave-origin"; }
     Mod+W hotkey-overlay-title="Open a Browser: Firefox" { spawn "firefox"; }
-    Mod+N hotkey-overlay-title="Open a Nemo" { spawn "nemo"; }
+    Mod+N hotkey-overlay-title="Open a Luciole" { spawn "luciole"; }
 
     Mod+Q repeat=false { close-window; }
 
