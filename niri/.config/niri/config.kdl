@@ -14,7 +14,6 @@
 //spawn Noctalia shell
 spawn-at-startup "noctalia"
 spawn-at-startup "dbus-update-activation-environment" "--all"
-//spawn-at-startup "sh" "-c" "gnome-keyring-daemon --start --components=secrets"
 
 prefer-no-csd
 
@@ -53,7 +52,7 @@ binds {
     Mod+Q repeat=false { close-window; }
 
     // Kill stuck process
-    Mod+Shift+Q hotkey-overlay-title="Xkill: Niri" { spawn-sh "~/.config/niri/xkill.sh"; }
+    Mod+Shift+Q hotkey-overlay-title="Xkill: Niri" { spawn-sh "~/.config/noctalia/xkill.sh"; }
     
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
