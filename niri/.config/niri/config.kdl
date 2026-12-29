@@ -50,10 +50,11 @@ binds {
     Mod+N hotkey-overlay-title="Open a Luciole" { spawn "luciole"; }
 
     Mod+Q repeat=false { close-window; }
-
     // Kill stuck process
     Mod+Shift+Q hotkey-overlay-title="Xkill: Niri" { spawn-sh "~/.config/noctalia/xkill.sh"; }
     
+    Mod+E hotkey-overlay-title="System info and temps" { spawn-sh "noctalia msg panel-toggle control-center system"; }
+
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
     // or do a four-finger swipe up on a touchpad.
@@ -508,7 +509,7 @@ animations {
 // Example: enable rounded corners for all windows.
 // (This example rule is commented out with a "/-" in front.)
 window-rule {
-    match app-id="code"
+    match app-id="firefox"
     open-maximized true
 }
 window-rule {
