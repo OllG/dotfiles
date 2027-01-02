@@ -15,7 +15,7 @@
 spawn-at-startup "noctalia"
 spawn-at-startup "dbus-update-activation-environment" "--all"
 
-prefer-no-csd
+//prefer-no-csd
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
@@ -517,6 +517,24 @@ window-rule {
     match title="Sign in - Google Accounts — Mozilla Firefox"
     open-floating true
 }
+
+window-rule {
+    match app-id=r#"firefox$"# title=r#"^(Downloads|Library)$"#
+    open-floating true
+    default-column-width { fixed 900; }
+    default-window-height { fixed 600; }
+}
+
+//window-rule {
+//    match app-id=r#"firefox$"# title=r#"^(Downloads|Library)$"#
+//    open-floating true
+//}
+
+//window-rule {
+//    //match app-id="firefox"
+//    match title="Sign in - Google Accounts — Mozilla Firefox"
+//    open-floating true
+//}
 window-rule {
     open-fullscreen false
     geometry-corner-radius 5

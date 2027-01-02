@@ -13,3 +13,4 @@ export EDITOR=vim
 export VISUAL=vim 
 export SYSTEMD_EDITOR=vim
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.npm-global/bin:$PATH"
